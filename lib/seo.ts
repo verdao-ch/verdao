@@ -164,7 +164,10 @@ export function breadcrumbsNode(
   trail: { name: string; path: string }[]
 ): Node {
   return {
-    "@type": "BreadcrumbList",
+    
+  "@type": "BreadcrumbList",
+  "@id": `${absoluteUrl(trail[trail.length - 1].path)}#breadcrumb`,
+  
     itemListElement: trail.map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -173,7 +176,6 @@ export function breadcrumbsNode(
     })),
   };
 }
-
 export function faqNode(
   items: { question: string; answer: string }[]
 ): Node | null {
