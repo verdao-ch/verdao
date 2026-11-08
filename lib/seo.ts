@@ -197,7 +197,7 @@ export function faqNode(
 export function bicycleListNode(): Node {
   return {
     "@type": "ItemList",
-    name: "BAMBOOGO bicycles in development",
+    name: "BAMBOOGO bicycle collection",
     itemListElement: [
       "BAMBOOGO Road",
       "BAMBOOGO Gravel",
