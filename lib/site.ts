@@ -41,4 +41,6 @@ export const productKeywords = [
   "sustainable gravel bike",
   "sustainable mountain bike",
   "sustainable cargo bike",
-] as const;
+  "bamboo city bike",
+  "sustainable city bike",
+  ] as const;
