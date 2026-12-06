@@ -12,7 +12,7 @@ export const publicRoutes: RouteEntry[] = [
     path: "/",
     label: "Home",
     description: "BAMBOOGO bamboo bicycles from Bern, Switzerland",
-    changefreq: "weekly",
+    changefreq: "monthly",
     priority: 1,
   },
   {
@@ -52,7 +52,7 @@ export const publicRoutes: RouteEntry[] = [
     label: "Support",
     description:
       "Support the development of BAMBOOGO bamboo bicycles and help move the road, gravel, mountain, city and cargo concepts to the next stage",
-    changefreq: "weekly",
+    changefreq: "monthly",
     priority: 0.8,
   },
   {
